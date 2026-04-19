@@ -121,13 +121,13 @@ Raw Data (344 rows)
 └───────────────────┬───────────────────────────────┘
                     │
                     ▼
-        ┌───────────────────────┐
+        ┌────────────────────────┐
         │  RandomForestClassifier│
-        │  n_estimators=200     │
-        │  oob_score=True       │
-        │  class_weight=balanced│
-        │  random_state=42      │
-        └───────────────────────┘
+        │  n_estimators=200      │
+        │  oob_score=True        │
+        │  class_weight=balanced │
+        │  random_state=42       │
+        └────────────────────────┘
                     │
                     ▼
             GridSearchCV (5-Fold Stratified CV)
